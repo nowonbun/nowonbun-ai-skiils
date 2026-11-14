@@ -4,3 +4,5 @@
 *.java text eol=lf
 *.js text eol=lf
 *.php text eol=lf
+/script/install-codex-skills.sh text eol=lf
+/script/install_codex_skills.py text eol=lf

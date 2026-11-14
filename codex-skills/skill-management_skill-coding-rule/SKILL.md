@@ -1,69 +1,69 @@
 ---
 name: skill-coding-rule
-description: Java·Python·TypeScript·Bash·Vimscript·Common Lisp 코드와 JSON API·Markdown 문서를 작성하거나 검토할 때 해당 Google 스타일 가이드를 적용합니다.
+description: Java·Python·TypeScript·Bash·Vimscript·Common Lisp 코드와 JSON·Markdown을 작성하거나 검토할 때 스킬에 포함된 전체 규약을 오프라인으로 적용합니다.
 ---
 
 # Coding Rule
 
-## Must
+# Must
 
-### Scope
-- 작성·수정·검토 대상의 언어 또는 문서 형식에 해당하는 아래 가이드만 선택해야 합니다. 한 작업에 여러 형식이 있으면 파일별로 선택합니다.
-- 이 스킬은 규약의 선택과 적용 경계를 소유합니다. 세부 규칙과 예외의 원본은 링크된 Google 스타일 가이드입니다.
-- 파일 확장자만으로 적용 대상을 단정하지 말고 실제 언어와 용도를 확인해야 합니다. 특히 JSON 가이드는 일반 설정 파일의 서식 규칙이 아니라 JSON API 요청·응답 설계 가이드입니다.
-- 사용자가 제공한 `lispguide.md`의 "Common"은 공통 규약을 뜻하지 않습니다. 이 가이드는 Common Lisp 코드에만 적용해야 합니다.
-- 기존 파일의 코드베이스 관례 또는 상위 규칙과 충돌하는 항목은 임의의 일괄 변경으로 해결하지 말고, 적용 범위와 충돌을 식별해야 합니다.
+## 적용 범위
+- 코드나 문서를 작성·수정·검토할 때 실제 언어와 용도에 맞는 로컬 규약을 선택합니다.
+- 이 스킬은 오프라인 규약의 선택·읽기·검증을 정의합니다. 세부 규칙과 예외는 아래에 포함된 전체 문서가 소유합니다.
+- 지원하지 않는 언어에 다른 언어의 규약을 전파하지 않습니다.
+- JSON API 설계 지침은 요청·응답에 적용합니다. 일반 JSON 설정에는 문법 검증과 해당 설정 스키마를 적용하며 API 예약 속성이나 camelCase로 기존 키를 임의 변경하지 않습니다.
+- Bash 가이드는 PowerShell·cmd에 적용하지 않습니다. Common Lisp 가이드는 전 언어 공통 규약이 아닙니다.
 
-### Sources and Application
+## 오프라인 소스와 읽기 계약
+- 모든 경로는 이 `SKILL.md`가 있는 폴더 기준으로 해석합니다. 스킬을 배포할 때 `references/`와 `scripts/`를 함께 포함합니다.
+- 아래 문서는 짧은 요약이 아니라 전체 본문·예외·예시를 포함합니다. 적용하는 언어의 문서를 처음부터 끝까지 읽고 모든 규칙 범주를 검토합니다. 긴 문서는 순서대로 나누어 읽되 도구 출력의 잘린 부분을 생략하지 않습니다.
+- 외부 링크는 출처·배경·API 설명용입니다. 규약을 확인하기 위해 온라인 URL, 브라우저, 외부 검색 또는 원격 MCP에 접속하지 않습니다.
+- 로컬 규약은 고정 스냅샷입니다. 실행 시 최신 버전을 조회하거나 자동 다운로드하지 않습니다. 사용자가 별도로 갱신을 요청한 경우에만 작성 작업으로 취급합니다.
 
-#### Java
-- [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)를 Java 소스에 적용합니다.
-- UTF-8, 파일 구조와 import, 2칸 블록 들여쓰기, 최소 4칸 이어쓰기, 예외가 있는 100자 열 제한, 중괄호, 식별자 명명, `@Override`, Javadoc의 적용 대상과 예외를 확인해야 합니다.
+| 대상 | 필수 로컬 규약 | 함께 읽을 범위 |
+| --- | --- | --- |
+| Java | [Java 전체 규약](references/java.md) | 파일 구조, 서식, 명명, 프로그래밍 관행, Javadoc 전체 |
+| JSON API | [JSON 전체 규약](references/upstream/jsoncguide.md) | 문법, 이름·값·자료형, 구조·예약 속성, 순서, 예시 전체 |
+| Markdown | [Markdown 전체 규약](references/upstream/docguide/style.md) | 구조·제목·목록·코드·링크·이미지·표 전체 및 [대문자 표기](references/capitalization.md)의 제목·헤더 관련 절 |
+| Python | [Python 전체 규약](references/upstream/pyguide.md) | 언어 사용·스타일 전체 및 [PEP 8](references/pep-0008.md)의 명명 규약과 Python 가이드가 위임한 권고 절 |
+| Bash | [Shell 전체 규약](references/upstream/shellguide.md) | 환경·주석·서식·언어 기능·명명·명령 호출 전체 |
+| TypeScript | [TypeScript 전체 규약](references/typescript.md) | 파일·모듈·언어 기능·명명·타입·도구 체인·주석·운영 정책 전체 |
+| Vimscript | [Vimscript 전체 규약](references/upstream/vimscriptguide.md) | 이식성·플러그인·설정·서식 전체; 모호한 항목의 설명은 [상세 가이드](references/upstream/vimscriptfull.md) |
+| Common Lisp | [Common Lisp 전체 규약](references/upstream/lispguide.md) | 기존 코드·서식·문서화·명명·언어 사용 전체; 본문에서 위임한 항목은 [프로그래밍 가이드](references/upstream/lispprogrammingguide.md) |
 
-#### JSON API
-- [Google JSON Style Guide](https://google.github.io/styleguide/jsoncguide.html)를 JSON API의 요청·응답 및 속성 설계에 적용합니다.
-- 실제 JSON에는 주석을 넣지 않고, 키와 문자열 값은 큰따옴표로 작성하며, 속성 이름은 의미 있는 camelCase로 정합니다. 맵의 임의 키에는 속성 명명 규칙을 강제하지 않습니다.
-- 날짜·기간·열거형 및 예약 속성은 해당 절을 확인해야 합니다. 가이드의 예시 구조나 예약 속성을 모든 JSON 문서에 의무적으로 삽입해서는 안 됩니다.
+- PEP 8과 보충 가이드는 원래 가이드에서 위임한 범위에만 적용합니다. 예를 들어 PEP 8의 79자 제한으로 Google Python의 80자 제한을 덮어쓰지 않습니다.
+- Markdown 코드 블록 안의 코드는 표시된 언어의 규약도 검토합니다. JSON 문자열 속 코드처럼 자료형의 실제 역할이 다른 경우에는 구분해서 적용합니다.
+- 특정 문서 형식을 규정한 프로젝트 계약이 있으면 그 구조를 유지합니다. 예를 들어 `SKILL.md`의 frontmatter와 필수 섹션 구조를 일반 Markdown 서식 선호로 변경하지 않습니다.
+- 본문의 의무·금지·권고·허용·예외를 구분합니다. 선택적 예시나 권고를 무조건적인 의무로 강화하지 않습니다.
+- 규칙을 실제로 외부 문서에만 위임했고 포함된 자료로 그 판단을 할 수 없다면 해당 항목을 미검증으로 보고합니다. 기억으로 채우거나 온라인 접속으로 우회하지 않습니다.
 
-#### Markdown
-- [Google Markdown Style Guide](https://google.github.io/styleguide/docguide/style.html)를 Markdown 문서에 적용합니다.
-- 원본 텍스트의 가독성을 유지하고, H1은 하나만 사용하며, 설명적인 제목, 후행 공백 없는 줄, 언어가 표시된 fenced code block을 사용합니다.
-- 일반 본문의 80자 줄 제한에는 링크·표·제목·코드 블록 등의 예외가 있습니다. `[TOC]` 같은 호스팅 의존 문법은 실제 렌더러가 지원할 때만 사용합니다.
+## 적용과 검증
+- 변경 전에 해당 규약의 모든 절을 확인하여 적용 항목·비적용 항목·예외를 분류합니다. 식별자, import, 문서 주석, 오류 처리, 자료형과 API 설계처럼 포매터가 검사하지 않는 항목도 포함합니다.
+- 변경한 코드에는 적용 가능한 의무·금지 규칙을 반영하고, 권고와 예외를 채택하지 않은 경우 이유를 남깁니다.
+- 요청 범위 안의 변경만 수행하고, 기존 공개 API·직렬화 스키마·인터프리터 호환성을 스타일 정리를 이유로 깨뜨리지 않습니다.
+- 설치되어 있는 프로젝트 포매터·린터·파서·타입 검사·테스트를 활용합니다. 오프라인 실행 중 도구·패키지를 원격 설치하지 않습니다.
+- 도구 검사 뒤 로컬 규약으로 수동 검토하여 자동 검사 밖의 항목을 확인합니다. 검사 도구가 없으면 수동 확인 여부와 실행하지 못한 검사를 구분합니다.
+- 결과에는 변경 파일, 적용 로컬 문서·절, 검사 결과, 예외와 미검증 항목을 남깁니다. 미검증 항목이 있는 상태를 전체 규약 준수로 보고하지 않습니다.
 
-#### Python
-- [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)를 Python 소스에 적용합니다.
-- 4칸 들여쓰기와 탭 금지, 예외가 있는 80자 줄 제한, import·명명·docstring 규칙을 확인해야 합니다. 공개 API를 추가·수정할 때는 타입 주석과 프로젝트의 타입 검사 가능 여부를 확인합니다.
+## 패키지 무결성과 오류 처리
+- 오프라인 패키지의 정적 무결성은 `python scripts/validate_offline.py`로 확인할 수 있습니다. 이 검사는 네트워크나 서드파티 Python 패키지를 사용하지 않으며 코드 스타일 자체의 준수를 입증하지 않습니다.
+- 사용할 로컬 규약이 없거나 비어 있거나 손상되었다면 그 규약을 요구하는 작업을 중지하고 누락 경로와 복구 필요성을 보고합니다. 복구 후 검사를 통과한 경우에만 재실행합니다.
+- HTML 원본은 보존·대조용입니다. 실행할 규약은 표의 텍스트 문서로 읽고, 원본 HTML의 스크립트·스타일·원격 자원을 실행하지 않습니다.
+- 출처·버전·라이선스와 변환 이력은 [출처 고지](references/SOURCES.md), 파일 해시는 `references/snapshot.json`에 있습니다.
 
-#### Shell
-- [Google Shell Style Guide](https://google.github.io/styleguide/shellguide.html)를 Bash 스크립트에 적용합니다. PowerShell 또는 다른 셸의 문법 규칙으로 확장해서는 안 됩니다.
-- 실행 파일의 인터프리터, 인용과 변수 확장, 명령 치환, 오류·반환값 처리, 함수 및 파일 명명을 확인합니다. 사용 가능하면 ShellCheck로 검사합니다.
+# Must NOT
 
-#### TypeScript
-- [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html)를 TypeScript 소스에 적용합니다.
-- ES 모듈, `const` 우선·재할당 시 `let`, `var` 금지, 일반 문자열의 작은따옴표, 명시적 세미콜론, 명명 및 타입 사용 규칙을 확인합니다. 예시의 선택적 서식을 유일한 허용 형식으로 강제하지 않습니다.
+## 금지 사항
+- 전체 규약 대신 주요 항목 요약이나 모델의 기억만으로 적용을 끝내서는 안 됩니다.
+- 포매터 통과 또는 패키지 무결성 검사만으로 모든 규칙이 지켜졌다고 단정해서는 안 됩니다.
+- 다른 언어의 들여쓰기·줄 길이·명명 규칙을 공통 기본값으로 사용해서는 안 됩니다.
+- 요청받지 않은 파일을 일괄 재포맷하거나 의미 변경을 스타일 변경에 숨겨서는 안 됩니다.
+- 로컬 자료의 외부 링크를 필수 온라인 실행 단계로 해석해서는 안 됩니다.
 
-#### Vimscript
-- [Google Vimscript Style Guide](https://google.github.io/styleguide/vimscriptguide.html)를 Vimscript에 적용합니다. Vim 설정·플러그인에만 사용하고 다른 언어의 설정 파일에 적용해서는 안 됩니다.
-- 이식성을 위해 문자열 인용, 명시적인 대소문자 매칭, 로컬 설정 변경을 확인하고, 2칸 들여쓰기·탭 금지·후행 공백 금지를 적용합니다.
+# Definition of Done
 
-#### Common Lisp
-- [Google Common Lisp Style Guide](https://google.github.io/styleguide/lispguide.html)를 Common Lisp 코드에만 적용합니다.
-- 해당 프로젝트의 관례를 확인하고, 원문의 함수형 스타일·상태 변경·패키지·명명·문서화 지침 중 변경 대상에 관련된 절을 선택합니다. 다른 언어의 공통 기본값으로 사용하지 않습니다.
-
-### Verification
-- 변경 파일별로 적용한 가이드와 확인한 절을 식별하고, 원문 요약에 없는 예외가 판단을 바꾸면 원문의 해당 절을 확인해야 합니다.
-- 프로젝트에 있는 포매터·린터·파서·테스트 중 변경 위험에 맞는 검사를 실행하고 diff를 확인해야 합니다. 포매터 통과만으로 모든 명명·API 설계·문서화 규칙의 준수를 단정해서는 안 됩니다.
-- 원문이나 도구로 확인하지 못한 준수 항목은 검증되지 않은 항목으로 구분해야 합니다.
-
-## Must NOT
-
-### Boundaries
-- 규약 적용을 명분으로 요청받지 않은 파일을 일괄 재포맷하거나 의미 변경을 섞어서는 안 됩니다.
-- 한 언어의 들여쓰기·줄 길이·명명 규칙을 다른 언어 또는 문서 형식에 전파해서는 안 됩니다.
-- 원문이 허용하는 대안과 예외를 단일 선호 형식으로 축소해서는 안 됩니다.
-
-## Definition of Done
-
-### Completion checks
-- 각 변경 파일에 적합한 원본 가이드가 선택되고 적용 범위 밖의 변경이 없습니다.
-- 실행한 검사, 수동으로 확인한 규칙 및 미검증 항목이 구분됩니다.
+## 완료 기준
+- 적용 언어의 전체 규약과 필요한 위임 절을 로컬 파일에서 읽었습니다.
+- 변경에 관련된 규칙의 적용·예외·비적용을 구분하고 코드와 대조했습니다.
+- 검사 증거와 미검증 항목이 구분되며, 규약 확인에 네트워크 접근을 사용하지 않았습니다.
+- 스킬 패키지만 이동해도 전체 규약과 라이선스를 읽을 수 있습니다.

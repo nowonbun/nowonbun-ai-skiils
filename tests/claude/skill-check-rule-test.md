@@ -5,25 +5,20 @@
 - 테스트 식별자: skill-check-rule-test.md
 
 ## Checks
-1. 대상 파일은 UTF-8로 읽을 수 있어야 한다.
-2. frontmatter name은 skill-check-rule과 일치해야 한다.
-3. Must, Must NOT, Definition of Done H1이 존재해야 한다.
-4. U+FFFD 대체 문자가 없어야 한다.
-5. 상대 SKILL.md 참조가 있으면 실제 파일로 확인되어야 한다.
-6. 루트 저장소 지도와 수동 검토 프로필이 검사 범위에 포함되어야 한다.
-7. `.claude/worktrees` 복제본이 활성 검사 대상에서 제외되어야 한다.
+1. 대상은 UTF-8로 읽히고 name과 필수 H1이 존재해야 한다.
+2. 기본 검사와 명시적 전체 감사가 구분돼야 한다.
+3. 수동 검토 프로필은 명시적 요청 없이 수집하거나 완료 조건으로 사용하지 않아야 한다.
+4. worktree·백업·이력은 활성 규칙에서 제외돼야 한다.
+5. 이 검증은 수동 검토 프로필의 내용을 읽지 않아야 한다.
 
 ## Verification Command
 ~~~powershell
 $target = Resolve-Path 'D:/work/nowonbun-ai-skills/claude-skills/skill-check-rule/SKILL.md'
-$readme = Resolve-Path 'D:/work/nowonbun-ai-skills/README.md'
-$manualReview = Resolve-Path 'D:/work/nowonbun-ai-skills/CLAUDE.md'
 $test = Resolve-Path 'D:/work/nowonbun-ai-skills/tests/claude/skill-check-rule-test.md'
 $text = Get-Content -LiteralPath $target -Raw -Encoding UTF8
-$text.Length -gt 0 -and $text -match 'name:\s*skill-check-rule' -and $text.Contains('global_instructions.md') -and $text.Contains('README.md') -and $text.Contains('.claude/worktrees') -and (Get-Content -LiteralPath $readme -Raw -Encoding UTF8).Contains('CLAUDE.md') -and (Get-Content -LiteralPath $manualReview -Raw -Encoding UTF8).Contains('수동 검토 프로필') -and $text -match '# Must' -and $text -match '# Must NOT' -and $text -match '# Definition of Done' -and -not $text.Contains([char]0xFFFD) -and (Get-Content -LiteralPath $test -Raw -Encoding UTF8).Length -gt 0
+$text.Length -gt 0 -and $text -match 'name:\s*skill-check-rule' -and $text.Contains('기본 검사') -and $text.Contains('전체 감사') -and $text.Contains('명시적으로 검토를 요청받지 않으면 수집하거나 완료 조건에 포함해서는 안 됩니다.') -and $text.Contains('.claude/worktrees') -and $text -match '# Must' -and $text -match '# Must NOT' -and $text -match '# Definition of Done' -and -not $text.Contains([char]0xFFFD) -and (Get-Content -LiteralPath $test -Raw -Encoding UTF8).Length -gt 0
 ~~~
 
 ## Expected Evidence
-- 대상과 검증 문서는 UTF-8로 읽힌다.
-- identity와 필수 구조를 실행 로그로 확인할 수 있다.
-- 루트 저장소 지도, 수동 검토 프로필 및 worktree 제외 규칙이 확인된다.
+- 구조·범위·명시적 요청 경계의 정적 검사가 통과한다.
+- 이 검사는 외부 검토나 실제 에이전트 실행 동작을 검증하지 않는다.

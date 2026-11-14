@@ -1,4 +1,4 @@
-# 읽기 전용 정형 검사. 의미 검토와 본문 보존 검증은 호출자가 수행한다.
+﻿# 읽기 전용 정형 검사. 의미 검토와 본문 보존 검증은 호출자가 수행한다.
 [CmdletBinding(DefaultParameterSetName = 'Files')]
 param(
     [Parameter(Mandatory, ParameterSetName = 'Files')][string[]]$Paths,

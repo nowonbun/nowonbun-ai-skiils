@@ -1,0 +1,277 @@
+{
+  "snapshot_date": "2026-10-13",
+  "google_repository": "google/styleguide",
+  "google_commit": "0a7d5c8768211371646a3c1beeff8cd224b974be",
+  "files": [
+    {
+      "path": "references/capitalization.md",
+      "bytes": 5561,
+      "sha256": "ff49a91c43f8857b71fcf4bb5c961266b6fb63570bdc94e4f1054262aa46e467",
+      "source_url": null
+    },
+    {
+      "path": "references/java.md",
+      "bytes": 48926,
+      "sha256": "c417a2504a676cfef7ca2bcba3d77148eb96426611b47ee0e57617fc9eea66d7",
+      "source_url": null
+    },
+    {
+      "path": "references/pep-0008.md",
+      "bytes": 50813,
+      "sha256": "ed2ae42775246babfc15320ce37a2f68a3781df704d3ecab88cb769523bcf0e1",
+      "source_url": null
+    },
+    {
+      "path": "references/typescript.md",
+      "bytes": 119272,
+      "sha256": "44c4da292a2189afb1fb727019706e9cdbb7a0d17c622aec8891a4a78c3e5fc2",
+      "source_url": null
+    },
+    {
+      "path": "references/upstream/APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    },
+    {
+      "path": "references/upstream/capitalization.html",
+      "bytes": 81728,
+      "sha256": "150ee70ec523b064da85322ba9091dfcbebc25d090c61f3f517a9ad4506fc713",
+      "source_url": "https://developers.google.com/style/capitalization"
+    },
+    {
+      "path": "references/upstream/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt"
+    },
+    {
+      "path": "references/upstream/docguide/style.md",
+      "bytes": 26009,
+      "sha256": "5712ee5beb61480d0146cf26c6720b90f90bdfd1fbc231a8a7068ee4696be375",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/docguide/style.md"
+    },
+    {
+      "path": "references/upstream/javaguide.html",
+      "bytes": 59790,
+      "sha256": "c4f0d4ac711a339ee1366f83a63a7fd072648ce668435fea6294cc267fe5539f",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/javaguide.html"
+    },
+    {
+      "path": "references/upstream/jsoncguide.md",
+      "bytes": 39151,
+      "sha256": "387e18fb975079cd385ef26ce54e8082677f66630773cf37710439325660dc14",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/jsoncguide.md"
+    },
+    {
+      "path": "references/upstream/LICENSE",
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/LICENSE"
+    },
+    {
+      "path": "references/upstream/lispguide.md",
+      "bytes": 76885,
+      "sha256": "5921cf0794c6bd98bbc5d151768355832bdb61bf6deed21be0fa794de6db0f58",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/lispguide.md"
+    },
+    {
+      "path": "references/upstream/lispprogrammingguide.md",
+      "bytes": 29624,
+      "sha256": "066cd7d19c82e47600cc4b5a03c5f17a405e7102cd56b8d72d36ff5454132dc6",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/lispprogrammingguide.md"
+    },
+    {
+      "path": "references/upstream/pep-0008.html",
+      "bytes": 121592,
+      "sha256": "9f4e669bee0fab4b1b0e60321b9ca8822b2f1e61a6ebe0243760294eaba0248e",
+      "source_url": "https://peps.python.org/pep-0008/"
+    },
+    {
+      "path": "references/upstream/pyguide.md",
+      "bytes": 117888,
+      "sha256": "f45b0aac74c5f1104d81b3e72a9096998356bc31af165cd0583eb5fe98c090de",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/pyguide.md"
+    },
+    {
+      "path": "references/upstream/shellguide.md",
+      "bytes": 40271,
+      "sha256": "5104b682e412dc8e8b84ff68649b682e932a8e3b57449901cf80943aa8cfaaef",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/shellguide.md"
+    },
+    {
+      "path": "references/upstream/tsguide.html",
+      "bytes": 141203,
+      "sha256": "3ab5ef4a659559bafeced5ad971f0805b5b8bb755decc6d0c195bd6a4a1c57a3",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/tsguide.html"
+    },
+    {
+      "path": "references/upstream/vimscriptfull.md",
+      "bytes": 29617,
+      "sha256": "242a59999dd7de570f9a62ee650a32c5ed9f625554653f2cfc962a8bbeb54c2f",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/vimscriptfull.md"
+    },
+    {
+      "path": "references/upstream/vimscriptguide.md",
+      "bytes": 8333,
+      "sha256": "97995c4bdebcd13a280b0eaddee4d1f26f06fd9b4b828558fe960b026debe2e4",
+      "source_url": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/vimscriptguide.md"
+    }
+  ],
+  "html_conversions": [
+    {
+      "source": "references/upstream/javaguide.html",
+      "reference": "references/java.md",
+      "text_nodes": 1032,
+      "headings": 95,
+      "code_blocks": 31,
+      "all_text_nodes_preserved": true
+    },
+    {
+      "source": "references/upstream/tsguide.html",
+      "reference": "references/typescript.md",
+      "text_nodes": 2174,
+      "headings": 167,
+      "code_blocks": 207,
+      "all_text_nodes_preserved": true
+    },
+    {
+      "source": "references/upstream/pep-0008.html",
+      "reference": "references/pep-0008.md",
+      "text_nodes": 1990,
+      "headings": 43,
+      "code_blocks": 77,
+      "all_text_nodes_preserved": true
+    },
+    {
+      "source": "references/upstream/capitalization.html",
+      "reference": "references/capitalization.md",
+      "text_nodes": 82,
+      "headings": 11,
+      "code_blocks": 0,
+      "all_text_nodes_preserved": true
+    }
+  ],
+  "link_normalizations": [
+    {
+      "path": "references/pep-0008.md",
+      "original_sha256": "a03e75ec1d500521a468279afad1cc587413bc257701574ba03674012be5d793",
+      "rewrites": [
+        {
+          "from": "../pep-0007/",
+          "to": "https://peps.python.org/pep-0007/"
+        },
+        {
+          "from": "../pep-0257/",
+          "to": "https://peps.python.org/pep-0257/"
+        },
+        {
+          "from": "../pep-0020/",
+          "to": "https://peps.python.org/pep-0020/"
+        },
+        {
+          "from": "../pep-0257/",
+          "to": "https://peps.python.org/pep-0257/"
+        },
+        {
+          "from": "../pep-0257/",
+          "to": "https://peps.python.org/pep-0257/"
+        },
+        {
+          "from": "../pep-0257/",
+          "to": "https://peps.python.org/pep-0257/"
+        },
+        {
+          "from": "../pep-3131/#policy-specification",
+          "to": "https://peps.python.org/pep-3131/#policy-specification"
+        },
+        {
+          "from": "../pep-3131/",
+          "to": "https://peps.python.org/pep-3131/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0207/",
+          "to": "https://peps.python.org/pep-0207/"
+        },
+        {
+          "from": "../pep-3151/",
+          "to": "https://peps.python.org/pep-3151/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        },
+        {
+          "from": "../pep-0526/",
+          "to": "https://peps.python.org/pep-0526/"
+        },
+        {
+          "from": "../pep-0526/",
+          "to": "https://peps.python.org/pep-0526/"
+        },
+        {
+          "from": "../pep-0484/",
+          "to": "https://peps.python.org/pep-0484/"
+        }
+      ]
+    },
+    {
+      "path": "references/upstream/docguide/style.md",
+      "original_sha256": "26d2f0c676f6d76a7fe2313e34c1313774d565ef1fed5fabac34f54f5bc2c46e",
+      "rewrites": [
+        {
+          "from": "philosophy.md",
+          "to": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/docguide/philosophy.md"
+        }
+      ]
+    },
+    {
+      "path": "references/upstream/jsoncguide.md",
+      "original_sha256": "237958b92205af1cfbcc80553d427ceb97fc2f63139009b570fd70b532e68b23",
+      "rewrites": [
+        {
+          "from": "jsoncguide_example_01.png",
+          "to": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/jsoncguide_example_01.png"
+        },
+        {
+          "from": "jsoncguide_example_02.png",
+          "to": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/jsoncguide_example_02.png"
+        }
+      ]
+    },
+    {
+      "path": "references/upstream/pyguide.md",
+      "original_sha256": "2733cb0f648deb70933c3940e0965453f880011145fcc10b28a76ecea66e9ce4",
+      "rewrites": [
+        {
+          "from": "google_python_style.vim",
+          "to": "https://raw.githubusercontent.com/google/styleguide/0a7d5c8768211371646a3c1beeff8cd224b974be/google_python_style.vim"
+        }
+      ]
+    }
+  ]
+}
