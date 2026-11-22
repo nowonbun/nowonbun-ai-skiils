@@ -70,7 +70,8 @@ nowonbun-harness/
 
 ## `codex-skills` 구성
 
-`codex-skills/` 아래 스킬은 `분류명_스킬명/` 폴더 단위로 관리하고, 각 폴더의 본문 문서는 `SKILL.md`다.
+`codex-skills/` 아래 스킬은 폴더 단위로 관리하고, 각 폴더의 본문 문서는 `SKILL.md`다.
+기존 관리 규칙은 주로 `분류명_스킬명/`, 독립적인 작업 스킬은 고유 이름의 폴더를 사용한다.
 
 예:
 - `action-management_ai-agent/SKILL.md`
@@ -90,6 +91,25 @@ nowonbun-harness/
 - `tool-usage-management_*`: 외부 도구/MCP 사용 규칙
 - `vocabulary-management_*`: 용어 정의와 해석 기준
 - `stock-management_*`: 주식 분석 관련 문서
+
+### 작업별 스킬
+
+| 스킬 | 역할 |
+| --- | --- |
+| [typescript-engineering](codex-skills/typescript-engineering/SKILL.md) | 프런트·배치 공통 TypeScript 계약·비동기 경계 |
+| [vue-frontend](codex-skills/vue-frontend/SKILL.md) | Vue 버전·반응성·화면·상태·사용자 행동 검증 |
+| [java-service](codex-skills/java-service/SKILL.md) | Java 서비스·권한·업무 트랜잭션 |
+| [java-persistence](codex-skills/java-persistence/SKILL.md) | JPA 우선 영속성 설계·Hibernate 조회·조건부 MyBatis 매핑 |
+| [internal-batch](codex-skills/internal-batch/SKILL.md) | Python·TypeScript 배치의 중복·재시도·재개·부분 실패 |
+| [software-design](codex-skills/software-design/SKILL.md) | 설계 대안·공개 계약·의존성 경계 |
+| [skill-behavior-check](codex-skills/skill-behavior-check/SKILL.md) | 합성 시나리오와 관찰 증거의 행동 계약 평가 |
+| [project-skill-design](codex-skills/project-skill-design/SKILL.md) | 공통 제약을 보존하는 프로젝트 전용 스킬 작성 |
+| [subagent-orchestration](codex-skills/subagent-orchestration/SKILL.md) | 명시적으로 허용된 서브에이전트 배정·파일 소유권·회수·통합 검증 |
+| [skill-search-ecc](codex-skills/skill-search-ecc/SKILL.md) | 튜닝 시 로컬 ECC 색인·gh 변경 확인·보안 검토 |
+
+프로젝트 파일과 실제 의존성에 맞는 스킬만 선택한다.
+이 목록은 Spring Boot·JPA·MyBatis·Pinia·Nuxt 사용이나 특정 버전을 가정하지 않는다.
+스킬의 출처 링크는 참고 근거이며 일반 개발 실행에서 원격 검색·설치를 요구하지 않는다.
 
 ## 스크립트
 

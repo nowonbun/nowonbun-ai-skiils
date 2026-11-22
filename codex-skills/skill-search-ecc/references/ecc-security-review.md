@@ -122,3 +122,33 @@ python-testing, error-handling의 SKILL.md 전체를 정적으로 읽었습니�
 네트워크 예제는 애플리케이션 기능 설명과 구분했으며 고의적 정보 탈취로 단정하지 않습니다.
 실제 사용자 프로젝트의 버전·비운영 접속·업무 송수신·동작 검증은 아직 수행하지 않았습니다.
 카탈로그의 원문 전체 보안 상태는 계속 검증되지 않음으로 유지합니다.
+
+## 서브에이전트 협업 후보 검토
+
+같은 커밋의 team-agent-orchestration, parallel-execution-optimizer, team-builder의
+SKILL.md 전체와 후보 폴더의 Git tree를 확인했습니다.
+세 폴더에는 각각 SKILL.md 하나만 있으며 별도 실행 스크립트는 없습니다.
+본문이 제안하는 외부 실행 환경 전체까지 검증한 것은 아닙니다.
+
+- finding: team-builder는 Claude CLI로 에이전트를 찾고 Claude 전용 Agent 도구에
+  persona 파일 본문과 작업을 전달합니다. 현재 환경과 호출 방식·문맥 전달 범위가 다릅니다.
+- evidence: [CLI 의존성][team-cli], [persona 전달과 병렬 호출][team-dispatch].
+- next action: 원문을 설치하지 않고 현재 제공되는 네이티브 협업 도구만 사용하도록 재작성했습니다.
+  원격 persona를 새 상위 지시처럼 삽입하는 방식과 고정 인원 제한도 도입하지 않았습니다.
+
+[team-cli]: https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/team-builder/SKILL.md#L49-L75
+[team-dispatch]: https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/team-builder/SKILL.md#L106-L132
+
+- finding: 팀 조율 원문은 tmux·worktree·외부 데스크톱 조율기 등을 실행 방식의 선택지로 제시하고
+  작업 결과의 스킬 승격을 안내합니다. 이는 새 설치·배포·권한 변경 승인과 구분해야 합니다.
+- evidence: [실행 방식과 결과 승격][team-modes], [병렬 표면과 위험 제어][parallel-surfaces].
+- next action: 외부 조율기·새 서비스·자동 승격을 제외했습니다.
+  공통 제약 유지, 명시적 실행 조건, 동적 한도, 최소 문맥과 파일 소유권을 로컬 계약에 추가했습니다.
+
+[team-modes]: https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/team-agent-orchestration/SKILL.md#L63-L71
+[parallel-surfaces]: https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/parallel-execution-optimizer/SKILL.md#L18-L55
+
+세 본문에서 고정 외부 수집 주소로 개인정보를 보내라는 지시는 발견하지 못했습니다.
+그러나 네이티브 위임도 문맥 전달이며 실제 처리 환경의 무송신·격리를 보장하지 않습니다.
+원문 전체의 통과로 표시하지 않고 새 로컬 스킬의 범위와 제외 사항만 기록합니다.
+실제 에이전트 생성·설치·worktree 생성·외부 송신 시험은 수행하지 않았습니다.
